@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/lavender-sage-banner.svg" alt="Mayumi Shehara — Business Analyst with a software engineering foundation" width="100%" />
+<img src="assets/lavender-sage-banner.svg" alt="Mayumi Shehara — Business Analyst" width="100%" />
 
 [Portfolio](https://mayucodes.github.io/) · [LinkedIn](https://www.linkedin.com/in/mayumi-shehara/) · [Medium](https://medium.com/@mayumi.shehara)
 
@@ -25,15 +25,15 @@ Currently working as an Associate Business Analyst and pursuing a BSc (Hons) in 
 ## 03 / The toolbox
 
 <p>
-  <img alt="Jira" src="https://img.shields.io/badge/Jira-72876E?style=flat-square&amp;logo=jira&amp;logoColor=white" />
-  <img alt="Confluence" src="https://img.shields.io/badge/Confluence-72876E?style=flat-square&amp;logo=confluence&amp;logoColor=white" />
-  <img alt="Postman" src="https://img.shields.io/badge/Postman-9282AA?style=flat-square&amp;logo=postman&amp;logoColor=white" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-9282AA?style=flat-square&amp;logo=postgresql&amp;logoColor=white" />
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-9282AA?style=flat-square&amp;logo=mysql&amp;logoColor=white" />
-  <img alt="Figma" src="https://img.shields.io/badge/Figma-9282AA?style=flat-square&amp;logo=figma&amp;logoColor=white" />
-  <img alt="Miro" src="https://img.shields.io/badge/Miro-72876E?style=flat-square&amp;logo=miro&amp;logoColor=white" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-9282AA?style=flat-square" />
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-72876E?style=flat-square&amp;logo=github&amp;logoColor=white" />
+  <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&amp;logo=jira&amp;logoColor=white" />
+  <img alt="Confluence" src="https://img.shields.io/badge/Confluence-172B4D?style=flat-square&amp;logo=confluence&amp;logoColor=white" />
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&amp;logo=postman&amp;logoColor=black" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" />
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&amp;logo=figma&amp;logoColor=white" />
+  <img alt="Miro" src="https://img.shields.io/badge/Miro-FFD02F?style=flat-square&amp;logo=miro&amp;logoColor=050038" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-E76F00?style=flat-square&amp;labelColor=E76F00" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" />
 </p>
 
 ## 04 / Things I've been creating
