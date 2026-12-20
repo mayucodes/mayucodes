@@ -48,7 +48,7 @@ Currently working as an Associate Business Analyst and pursuing a BSc (Hons) in 
 
 Product thinking, API integrations, human behaviour, intuitive digital experiences and the little details that make a system work better.
 
-Open to collaborating on business intelligence and analytics projects. Pronouns: she/her.
+Open to collaborating on business + tech projects. Pronouns: she/her.
 
 [Get in touch](mailto:mayumishehara2601@gmail.com)
 
