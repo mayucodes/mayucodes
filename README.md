@@ -92,7 +92,7 @@ Currently working as an Associate Business Analyst and pursuing a BSc (Hons) in 
 | :--- | :--- |
 | [Personal portfolio](https://mayucodes.github.io/) | A home for my work, experience and creative experiments. |
 | [Spellbound](https://mayucodes.github.io/spellbound/) | An interactive, wizarding-world-inspired experience. |
-| Immersive reading companion | A bookish concept exploring how sound and atmosphere can bring fictional worlds to life. In ideation. |
+| [Dogear](https://dogear-ebon.vercel.app/) | A reading tracker where you can log your progress, save favourite quotes and keep a daily streak with Pip. |
 
 ## 05 / Currently curious about
 
