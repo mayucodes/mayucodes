@@ -12,7 +12,7 @@
 
 I'm a Business Analyst with a software engineering foundation and experience across fintech, logistics and healthcare. I enjoy figuring out how things work, asking the right questions and turning complicated business problems into clear, practical solutions.
 
-Currently working as an Associate Business Analyst and pursuing a BSc (Hons) in Business Information Systems. Outside work, I like experimenting with web projects, reading and finding creative ways to bring ideas to life.
+Currently working as an Associate Business Analyst and pursuing my bachelors at Cardiff Metropolitan University UK via ICBT. Outside work, I like experimenting with web projects, reading and finding creative ways to bring ideas to life.
 
 ## 02 / What I work with
 
